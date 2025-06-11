@@ -1,0 +1,92 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+
+
+}
+
+.navbar {
+    width: 1000px;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #282424;
+    color: #fff;
+    padding: 15px;
+    border: 4px solid;
+    border-image: linear-gradient(45deg, #787070, #888, #cfcfcf) 1;
+
+
+
+}
+
+.navbar-left .logo {
+    font-size: 17px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+.navbar-center .nav-links {
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-center .nav-links li {
+    margin-right: 30px;
+}
+
+.navbar-center .nav-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-right .cart-icon,
+.navbar-right .user-icon {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 1rem;
+    position: relative;
+}
+
+.navbar-right .cart-count {
+    background-color: #f44336;
+    color: #fff;
+    border-radius: 50%;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.8rem;
+    position: absolute;
+    top: -10px;
+    right: -0.5rem;
+}
+
+.canvas {
+    width: 40%;
+    height: 50vh;
+    background-color: #cfcfcf;
+    position: absolute;
+    top: 150px;
+    right: 350px;
+}
+
+.upload {
+    position: absolute;
+    top: 500px;
+    background-color: rgb(121, 148, 81);
+}

@@ -69,6 +69,8 @@ function RecipeForm() {
 
     return (
         <div>
+            <h1>RecipeC</h1>
+            <h5>AI-Powered Nutrition, Tailored for Indian Kitchens.</h5>
             <textarea
                 rows="6"
                 value={recipe}

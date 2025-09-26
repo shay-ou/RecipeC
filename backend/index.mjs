@@ -44,8 +44,11 @@ app.post("/suggest", async (req, res) => {
             • [step 1]
             • [step 2]
             • [step 3]
+            • [step 4]
+            • [step 5]
+
             
-            Be concise and clear. Use bullet points for both ingredients and instructions. use emoji for ingredienst to make it visually appealing
+            Be concise and clear. Use bullet points for both ingredients and instructions.The instruction should be in detail. use emoji for ingredienst to make it visually appealing
         `;
 
         const { text: suggestion } = await generateText({
